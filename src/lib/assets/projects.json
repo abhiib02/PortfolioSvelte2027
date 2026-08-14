@@ -1,0 +1,923 @@
+[
+   {
+      "Name": "ems.voyagersbeat.com",
+      "Type": "Employee Management System",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A web-based Employee Management System ",
+      "Image": "https://i.ibb.co/6RR9P85Q/image.png",
+      "Link": "https://ems.voyagersbeat.com/",
+      "Status": "Online",
+      "Published": "August 2025",
+      "Info": "A web-based Employee Management System (EMS) developed using CodeIgniter 4 (PHP) and integrated with a MySQL database. The platform is designed to streamline HR and administrative workflows by centralizing employee information, attendance, leave requests, and intuitive interface."
+   },
+   {
+      "Name": "Voyagersbeat.in",
+      "Type": "Travel Agency",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "api version travel packages catalog by Voyagersbeat.com content managed from Voyagersbeat.com",
+      "Image": "https://i.postimg.cc/g21B8RHM/image.png",
+      "Link": "https://voyagersbeat.in/",
+      "Status": "Online",
+      "Published": "May 2025",
+      "Info": "VoyagerBeat.in is a dynamic travel package catalog website built using HTML, CSS, JavaScript, and the CodeIgniter 4 (CI4) framework. It fetches real-time travel package data via APIs from VoyagersBeat.com, where all content is centrally managed through their backend dashboard. The frontend is lightweight, responsive, and API-driven for seamless updates and performance."
+   },
+     {
+      "Name": "Vidhi Vidhanya",
+      "Type": "Religious",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Religious and Pilgrimage Service Provider",
+      "Image": "https://name2brands.com/images/portfolio/vidhividhanya.webp",
+      "Link": "http://vidhividhanya.com/",
+      "Status": "Online",
+      "Published": "Apr 2024",
+      "Info": "At Vidhi Vidhanya, we believe that every spiritual journey is personal and sacred. Whether it's finding peace in your space, clarity in your heart, or connection with something greater, we’re here to walk alongside you with trust, tradition, and care."
+   },
+     {
+      "Name": "Skill Orbit",
+      "Type": "Educational",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Education Consulting firm",
+      "Image": "https://name2brands.com/images/portfolio/skillorbit.webp",
+      "Link": "https://skill-orbit.in/",
+      "Status": "Online",
+      "Published": "Apr 2024",
+      "Info": "At Skill Orbit, our mission is to provide the best online tuition classes that inspire young minds and empower talented female educators."
+   },
+     {
+      "Name": "JPM Industries",
+      "Type": "e-commerce",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "wordpress"
+      ],
+      "Desc": "A Electronics Manufacturer and Seller",
+      "Image": "https://name2brands.com/images/portfolio/jpmi.jpg",
+      "Link": "https://jpmindustries.in/",
+      "Status": "Online",
+      "Published": "Mar 2024",
+      "Info": "A Electronics Manufacturer and Seller"
+   },
+     {
+      "Name": "Shakti Foundation",
+      "Type": "NGO",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "NGO",
+      "Image": "https://name2brands.com/images/portfolio/shakti.webp",
+      "Link": "https://shakti.tarangfoundation.com/",
+      "Status": "Online",
+      "Published": "Feb 2024",
+      "Info": "Shakti Foundation is a dedicated non-profit organization committed to creating lasting change in the lives of underprivileged Womans."
+   },
+     {
+      "Name": "Tarang Foundation",
+      "Type": "NGO",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "NGO",
+      "Image": "https://i.ibb.co/S73kh6wy/image-1.webp",
+      "Link": "https://tarangfoundation.com/",
+      "Status": "Online",
+      "Published": "Jan 2024",
+      "Info": "Tarang Foundation is a dedicated non-profit organization committed to creating lasting change in the lives of underprivileged communities."
+   },
+     {
+      "Name": "Sonit Life",
+      "Type": "A Hydrogen Water Generator Seller",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Hydrogen Water Generator Seller",
+      "Image": "https://i.ibb.co/7xz3yWyb/image.png",
+      "Link": "https://sonitlife.com/",
+      "Status": "Online",
+      "Published": "Jan 2024",
+      "Info": "We lead the charge in health advancement through innovation. As pioneers in wellness technology, we craft cutting-edge hydrogen water generators designed to revolutionize your daily health routine with proven benefits."
+   },
+      {
+      "Name": "Admission Adda",
+      "Type": "A Education Consulting firm based in bihar",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Education Consulting firm based in bihar",
+      "Image": "https://i.ibb.co/R4gBTsFh/image.webp",
+      "Link": "https://admissionaadda.com/",
+      "Status": "Online",
+      "Published": "Dec 2024",
+      "Info": "We lead the charge in health advancement through innovation. As pioneers in wellness technology, we craft cutting-edge hydrogen water generators designed to revolutionize your daily health routine with proven benefits."
+   },
+     {
+      "Name": "Migrani Envirotech Engineers",
+      "Type": "A Water Treatment Company",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Water Treatment Company",
+      "Image": "https://i.ibb.co/ccLnRXF/image.webp",
+      "Link": "http://www.migrani.co.in/",
+      "Status": "Online",
+      "Published": "Dec 2024",
+      "Info": "MEEPL have a vast experience in field of Water & Environment engineering projects from concept to commissioning."
+   },
+     {
+      "Name": "Vidya Planner",
+      "Type": "A College and Career Counselling Company",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A College and Career Counselling Company",
+      "Image": "https://i.ibb.co/yBKv7rQ/image.png",
+      "Link": "https://vidyaplanner.com/",
+      "Status": "Online",
+      "Published": "Nov 2024",
+      "Info": "Vidya Planner is College and career Counselling Company which ties to 100+ College pan India"
+   },
+    {
+      "Name": "JP Minda Group",
+      "Type": "India Leading Auto Component Manufacturing",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "India Leading Auto Component Manufacturing",
+      "Image": "https://i.ibb.co/t4CDBhH/image.png",
+      "Link": "https://jpmgroup.co.in/",
+      "Status": "Online",
+      "Published": "Nov 2024",
+      "Info": "JP Minda Group have been delivering custom-made OEM Business, Instrumentation, Automobiles and Automated Paint Shops"
+   },
+    {
+      "Name": "B You",
+      "Type": "A Salon Cum Organic Beauty Product Store",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "wordpress"
+      ],
+      "Desc": "A Salon Cum Organic Beauty Product Store",
+      "Image": "https://i.ibb.co/1brL2cc/image.webp",
+      "Link": "https://byou24.com/",
+      "Status": "Online",
+      "Published": "Nov 2024",
+      "Info": "B You is a online Salon website that also sell Organic Beauty Products"
+   },
+    {
+      "Name": "GMAA Creations",
+      "Type": "A Online Scented Candle Store",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "wordpress"
+      ],
+      "Desc": "A Online Scented Candle Store",
+      "Image": "https://i.ibb.co/RYtRwTs/image.webp",
+      "Link": "https://gmaacreations.com/",
+      "Status": "Online",
+      "Published": "Oct 2024",
+      "Info": "GMAA Creations is a online woocommerce website that sell scented candles"
+   },
+    {
+      "Name": "Tuition Mantra",
+      "Type": "A Tutor Platorm",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Tutor Platorm",
+      "Image": "https://i.ibb.co/tH2d1NV/tm.webp",
+      "Link": "https://tuitionmantra.in/",
+      "Status": "Online",
+      "Published": "Oct 2024",
+      "Info": "Tuition Mantra is a Lead Generation website for tutors"
+   },
+    {
+      "Name": "Game of Perfume",
+      "Type": "A Perfume Manufacturer and Distributor",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci",
+        "wordpress"
+      ],
+      "Desc": "A Perfume Manufacturer and Distributor",
+      "Image": "https://i.ibb.co/0f9wrGy/image.webp",
+      "Link": "https://gameofperfumes.com/",
+      "Status": "Online",
+      "Published": "Sep 2024",
+      "Info": "Game of Perfumes is a online woocommerce website but a unique feature they want so i delivered that feature called as Perfume Bar where visitor can make their own perfumes using the combination of top,mid & Base Notes"
+   },
+    {
+      "Name": "Fame Craft",
+      "Type": "Influencer Agency",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Influencer Marketing Agency",
+      "Image": "https://pasteboard.co/vxC4892QU0yK.png",
+      "Link": "https://offlinesites.netlify.app/famecraft",
+      "Status": "Online",
+      "Published": "Sep 2024",
+      "Info": "FameCraft is a Influencer Agency that helps to connect brands to influencers."
+   },
+    {
+      "Name": "Travel n Tales",
+      "Type": "Travel Agency",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "Travel n Tales | A Travel agency which specialize in international honeymoon trip and packages",
+      "Image": "https://pasteboard.co/GDi1Bkdl7xJ9.webp",
+      "Link": "https://mytravelntales.in/",
+      "Status": "Online",
+      "Published": "Aug 2024",
+      "Info": "Travel n Tales is my 11th project while working in name2brands and 3rd Project for travel agency"
+   },
+   {
+      "Name": "Royal Star Entertainment",
+      "Type": "A Event management company ",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "Royal Star Entertainment | A Event management company for dance shows , tv , reality shows, promotion shooting",
+      "Image": "https://i.ibb.co/bvLcv4N/image-1.webp",
+      "Link": "https://royalstarsentertainment.in/",
+      "Status": "Online",
+      "Published": "Jul 2024",
+      "Info": "Royal Star Entertainment is my 10th project while working in name2brands."
+   },
+   {
+      "Name": "Orga Niche",
+      "Type": "A Salon Store where only organic beauty products used",
+      "Tech": [
+         "wordpress"
+      ],
+      "Desc": "Orga-Niché Stay Natural. Stay Classy",
+      "Image": "https://i.ibb.co/xzyZsvk/image.webp",
+      "Link": "https://orga-niche.co.in/",
+      "Status": "Online",
+      "Published": "Jul 2024",
+      "Info": "I used wordpress because they want a salon site with appointments and e-commerce with their products so easy and quick way to make a ecommerce website is to use woocommerce in wordpress"
+   },
+   {
+      "Name": "AM Films India",
+      "Type": "A Events and Film Production Company",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "Am Films | A Events and Film Production Company",
+      "Image": "https://amfilmsindia.in/screenshot.webp",
+      "Link": "https://amfilmsindia.in/",
+      "Status": "Online",
+      "Published": "Jun 2024",
+      "Info": "AM Films is my third project while working in name2brands. as name2brands aman sir told me that am films is their special client so show your most creativity while staying performant so this project is combination of my creativeness and performant"
+   },
+   {
+      "Name": "Name 2 brands",
+      "Type": "A Digital Marketing and Social Media Company",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "",
+      "Image": "https://i.ibb.co/SRcMJpr/image.webp",
+      "Link": "https://name2brands.com/",
+      "Status": "Online",
+      "Published": "May 2024",
+      "Info": "As a New Joinee this was my first assignment to redesign and revamped old site and optimize website for proper search engine optimization and other performance issues."
+   },
+   {
+      "Name": "PortFolio 2023 - 2024",
+      "Type": "2023 PortFolio",
+      "Tech": [
+         "html",
+         "css",
+         "svelte"
+      ],
+      "Desc": "My Portfolio for 2024",
+      "Image": "https://i.ibb.co/YfQ8D4b/image-1.webp",
+      "Link": "https://bhardwaj-23.netlify.app/",
+      "Status": "Online",
+      "Published": "Jan 2023",
+      "Github": "https://github.com/abhiib02/PortfolioSvelte",
+      "Info": "It was my Portfolio website which was made using sveltekit for 2023, it contains my Previous Work from Dec 2018 to Apr 2024"
+   },
+   {
+      "Name": "Caravan In Delhi",
+      "Type": "A Caravan hire Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Caravan hire Website where customer will contact and send query to hire caravan",
+      "Image": "http://caravanindelhi.com/capture.webp",
+      "Link": "http://caravanindelhi.com/",
+      "Status": "Offline",
+      "Published": "Mar 2024",
+      "Info": "My Freelance project"
+   },
+   {
+      "Name": "Dogra Human Helping Foundation",
+      "Type": "NGO Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A NGO Website with Payment Gateway Integration and Generated certificate authenticity checker",
+      "Image": "https://dograhumanhelpingfoundation.com/screenshot.webp",
+      "Link": "https://dograhumanhelpingfoundation.com/",
+      "Status": "Offline",
+      "Published": "Feb 2024",
+      "Info": "Dogra Human helping foundation was ngo project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "On Toez Beverages",
+      "Type": "Energy Drinks Ecommerce Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "wordpress"
+      ],
+      "Desc": "A Ecommerce Website for Energy Drinks Product Manufacturer",
+      "Image": "https://ontoez.com/screenshot.webp",
+      "Link": "https://ontoez.com/",
+      "Status": "Offline",
+      "Published": "Feb 2024",
+      "Info": "On Toez Beverages was beverage seller project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Select Solar & Electronics",
+      "Type": "Solar Panel Company",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Solar Panel Company Based in New South Wales,Ausralia",
+      "Image": "https://i.ibb.co/khtPGF3/Caspture.webp",
+      "Link": "https://selectse.com.au/",
+      "Status": "Online",
+      "Published": "Oct 2023",
+      "Info": "Select Solar & Electronics was solar panel dealer from australia this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Deploy OPTIQIQ",
+      "Type": "Career Consulting Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Career Consulting Company Based in Hyderabad",
+      "Image": "https://i.ibb.co/KGwFz6t/deployiq.webp",
+      "Link": "https://deployoptiqiq.in/",
+      "Status": "Offline",
+      "Published": "Oct 2023",
+      "Info": "Deploy OPTIQIQ was Career Consulting Company this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "GB GROUP",
+      "Type": "Multi Industry Company",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "Multi Industry Company",
+      "Image": "https://i.ibb.co/qrb1CKy/image.webp",
+      "Link": "https://gbgroup.com.in/",
+      "Status": "Offline",
+      "Published": "Sep 2023",
+      "info": "GB GROUP Multi Industry Company this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Yuva Kaushal Vikas Mandal",
+      "Type": "NGO Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci",
+         "wordpress"
+      ],
+      "Desc": "A NGO Website with Employee and worker Dashboard With ID Card Generation",
+      "Image": "https://i.ibb.co/GW80h0G/image.png",
+      "Link": "https://ykvm.org.in/",
+      "Status": "Offline",
+      "Published": "Sep 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Boss Auto Hire",
+      "Type": "Car Rental Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A car rental service company Based in Australia",
+      "Image": "https://i.ibb.co/mN89xf2/image.png",
+      "Link": "https://bossautohire.com.au/",
+      "Status": "Offline",
+      "Published": "Sep 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Nxtway digital Studio",
+      "Type": "Digital Marketing Agency Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "Digital Marketing Company Subsidery of Nxtwaystartup ",
+      "Image": "https://i.ibb.co/5TCkNtG/image.png",
+      "Link": "https://nxtway.in/",
+      "Status": "Offline",
+      "Published": "Aug 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Wyrobo",
+      "Type": "STEAM Kids Teaching Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A STEAM learning company for kids ",
+      "Image": "https://i.ibb.co/KjxGMR3/image.png",
+      "Link": "https://wyrobo.com/",
+      "Status": "Online",
+      "Published": "Aug 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Cocoo Craft",
+      "Type": "Events Planning and Production Company",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "ci"
+      ],
+      "Desc": "A Events Planning and Production Company",
+      "Image": "https://i.ibb.co/3c075qc/image.png",
+      "Link": "https://cocoocraft.com/?v=2",
+      "Status": "Online",
+      "Published": "Jul 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Gauragya Ayurvedic",
+      "Type": "Ayurvedic goods Manufacturer and Seller ",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "wordpress"
+      ],
+      "Desc": "A Ayurvedic goods Manufacturer and Seller Company",
+      "Image": "https://i.ibb.co/KDtsqrp/image.png",
+      "Link": "https://gauragyaayurvedic.com/",
+      "Status": "Online",
+      "Published": "Jun 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Yog Shiva",
+      "Type": "A Weed & Marijuana Product manufacturer",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "wordpress"
+      ],
+      "Desc": "A Ecommerce Website for Weed & Marijuana Product manufacturer ",
+      "Image": "https://i.ibb.co/7g0Nrc1/image.png",
+      "Link": "https://yogiik.com",
+      "Status": "Offline",
+      "Published": "May 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "Singh And Singh",
+      "Type": "Property Dealer Website",
+      "Tech": [
+         "html",
+         "css",
+         "js"
+      ],
+      "Desc": "A Website for Property Dealer who deal in property through out Delhi NCR",
+      "Image": "https://i.ibb.co/qyrh2QS/image.png",
+      "Link": "https://singhnsingh.com/",
+      "Status": "Offline",
+      "Published": "May 2023",
+      "Info": "this project assigned to me while working in nxtwaystartup"
+   },
+   {
+      "Name": "nxtway startup",
+      "Type": "A Website for compliance issues that small businesses and startups face",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Desc": "A Website for compliance issues that small businesses and startups face",
+      "Image": "https://i.ibb.co/4Wvdc5G/image.png",
+      "Link": "https://nxtway.in/",
+      "Status": "Online",
+      "Published": "Apr 2023",
+      "Info": "As a New Joinee this was my first assignment to build site from scratch and optimize website for proper search engine optimization and other performance issues."
+   },
+   {
+      "Name": "Voyagersbeat",
+      "Type": "Travel Agency Website for customized Packages and Booking",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Desc": "Travel Agency Website for customized Packages and Booking",
+      "Image": "https://i.ibb.co/cCz2XNC/image.png",
+      "Link": "https://voyagersbeat.com",
+      "Status": "Online",
+      "Published": "Mar 2019",
+      "Info": "Currently Working",
+      "Github": "https://github.com/abhiib02/Voyagersbeat"
+   },
+   {
+      "Name": "Youtube Thumbnail Downloader",
+      "Type": "Browser Extension",
+      "Tech": [
+         "js"
+      ],
+      "Desc": "A Youtube Thumbnail Downloader used by youtuber",
+      "Image": "ytd.png",
+      "Link": "https://microsoftedge.microsoft.com/addons/detail/hero-thumb-downloader/eionhgcppdmoemnmfgegpkdggipbfank",
+      "Status": "Online",
+      "Published": "Sep 2022",
+      "Github": "https://github.com/abhiib02/HeroThumbDownloader"
+   },
+   {
+      "Name": "Exhaustbaba",
+      "Type": "Bike Exhaust and Silencer Trader",
+      "Tech": [
+         "html",
+         "css",
+         "vuejs"
+      ],
+      "Image": "eb.png",
+      "Link": "https://exhaust-baba.netlify.app/",
+      "Status": "Offline",
+      "Published": "Jun 2022",
+      "Github": "https://github.com/abhiib02/exhaust-baba"
+   },
+   {
+      "Name": "Elliot Waves",
+      "Type": "Investment and Trading Tool",
+      "Tech": [
+         "html",
+         "css",
+         "js"
+      ],
+      "Image": "ewc.png",
+      "Link": "https://abhiib02.github.io/elliot_wave_calc/",
+      "Status": "Online",
+      "Published": "Dec 2021",
+      "Github": "https://github.com/abhiib02/elliot_wave_calc"
+   },
+   {
+      "Name": "Daikichi Service",
+      "Type": "Consultancy for india and japan",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "daikichi.png",
+      "Link": "https://daikichiconsulting.com/",
+      "Status": "Offline",
+      "Published": "Jan 2021"
+   },
+   {
+      "Name": "Laxmicart.com",
+      "Type": "Online Book Seller E-Commerce",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "wordpress"
+      ],
+      "Image": "laxmi.png",
+      "Link": "https://laxmicart.com/",
+      "Status": "Offline",
+      "Published": "Jan 2021"
+   },
+   {
+      "Name": "Woolman",
+      "Type": "Textile Machinery Distributor Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "woolman.jpg",
+      "Link": "https://woolman.in",
+      "Status": "Offline",
+      "Published": "Nov 2020"
+   },
+   {
+      "Name": "TicTacToe",
+      "Type": "Vue Web App (Personal Side Project)",
+      "Tech": [
+         "html",
+         "css",
+         "vuejs"
+      ],
+      "Image": "tictactoe.png",
+      "Link": "https://csb-gm3zpl.netlify.app/",
+      "Status": "Online",
+      "Published": "Nov 2020",
+      "Github": "https://github.com/abhiib02/Tic_Tac_Toe"
+   },
+   {
+      "Name": "Polar Autos",
+      "Type": "Seating manufacturing company Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "polarauto.png",
+      "Link": "https://polarauto.in",
+      "Status": "Offline",
+      "Published": "Oct 2020"
+   },
+   {
+      "Name": "Sachin Pack",
+      "Type": "Android App",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "vuejs"
+      ],
+      "Image": "splogo.png",
+      "Link": "",
+      "Status": "Offline",
+      "Published": "May 2020"
+   },
+   {
+      "Name": "Bhardwaj Netlify",
+      "Type": "Old PortFolio",
+      "Tech": [
+         "html",
+         "css",
+         "vuejs"
+      ],
+      "Image": "oldportfolio.png",
+      "Link": "https://bhardwaj-old.netlify.app/#/",
+      "Status": "Online",
+      "Published": "Nov 2019",
+      "Github": "https://github.com/abhiib02/vue"
+   },
+   {
+      "Name": "gangmy.design",
+      "Type": "Graphic Designer Portfolio Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "gang.jpg",
+      "Link": "http://gangmy.design/",
+      "Status": "Offline",
+      "Published": "Oct 2019"
+   },
+   {
+      "Name": "unitedchemical",
+      "Type": "Chemicle Business Company Website",
+      "Tech": [
+         "html",
+         "css",
+         "js"
+      ],
+      "Image": "uci.jpg",
+      "Link": "http://unitedchemical.in/",
+      "Status": "Online",
+      "Published": "Oct 2019"
+   },
+   {
+      "Name": "madanfashion",
+      "Type": "A Clothing Company Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php",
+         "wordpress"
+      ],
+      "Image": "mf.jpg",
+      "Link": "http://madanfashion.in/",
+      "Status": "Offline",
+      "Published": "Sep 2019"
+   },
+   {
+      "Name": "Victory World",
+      "Type": "Travel Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "vwt.jpg",
+      "Link": "http://vwt.epizy.com",
+      "Status": "Offline",
+      "Published": "Sep 2019",
+      "Github": "https://github.com/abhiib02/Victoryworldtourism"
+   },
+   {
+      "Name": "woodcraft",
+      "Type": "Interior Designing Company Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "wci.jpg",
+      "Link": "https://www.woodcraftint.com/",
+      "Status": "Offline",
+      "Published": "May 2019"
+   },
+   {
+      "Name": "gybindia",
+      "Type": "Business Consultation Company Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "gyb.jpg",
+      "Link": "https://offlinesites.netlify.app/gyb/",
+      "Status": "Offline",
+      "Published": "May 2019",
+      "Github": "https://github.com/abhiib02/demo_sites/tree/master/gyb"
+   },
+   {
+      "Name": "backstage",
+      "Type": "Modeling and photography Company Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "bsm.jpg",
+      "Link": "https://offlinesites.netlify.app/backstage/",
+      "Status": "Offline",
+      "Published": "April 2019",
+      "Github": "https://github.com/abhiib02/demo_sites/tree/master/backstage"
+   },
+   {
+      "Name": "dexo.media",
+      "Type": "Digital Marketing Agency Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "dexo.jpg",
+      "Link": "http://www.dexo.media/",
+      "Status": "Offline",
+      "Published": "April 2019"
+   },
+   {
+      "Name": "petitepebble",
+      "Type": "Business Consultation Company Website",
+      "Tech": [
+         "html",
+         "css",
+         "js",
+         "php"
+      ],
+      "Image": "pp.jpg",
+      "Link": "http://www.petitepebble.com/",
+      "Status": "Offline",
+      "Published": "Dec 2018"
+   },
+   {
+      "Name": "scc-education",
+      "Type": "A Tutor Company Website",
+      "Tech": [
+         "html",
+         "css",
+         "blogger"
+      ],
+      "Image": "scc.jpg",
+      "Link": "https://www.scc-education.com/",
+      "Status": "Offline",
+      "Published": "Jun 2015"
+   },
+   {
+      "Name": "dynamohack",
+      "Type": "My Old Tips and Tricks Blog",
+      "Tech": [
+         "html",
+         "css",
+         "blogger"
+      ],
+      "Image": "dynamo.jpg",
+      "Link": "https://dynamohack.blogspot.com/",
+      "Status": "Offline",
+      "Published": "Aug 2013"
+   }
+]
+
+
+
+
